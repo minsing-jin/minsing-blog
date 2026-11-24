@@ -95,3 +95,40 @@ EBS 다큐프라임 〈생각의 멸종〉
 그리고 NomaDamas를 만들고, 에이전트 설계를 도와주신 Markr AI Cheol H. Jeong 박사님, 함께 에너지를 나누며 도전을 이어나갈 수 있게 도와주신 Jeffrey Kim, DoYun Ha, Bobb (Byoungwook) Kim, Hojin Yang, Yongbin Choi, DongGeon Han 님께도 감사드립니다.
 
 여러분은 AI가 제시한 답을 어떻게 검증하고 계신가요?
+
+---
+
+# 바이럴 숏폼 훅 라이브러리와 물리·스포츠 장면 기반 카운팅/결론형 홍보 콘텐츠 아이디어. 실패 결론과 배움, 왜 하는가를 함께 전달하는 형식.
+
+- Source: discord
+- Captured: 2026-11-25T01:39:00+09:00
+- Type: idea
+- Destination: Projects
+- Next action: 후보 장면별로 첫 2초 훅, 시청자 질문, 결론·실패·배움 문장을 설계한다.
+- Project: [홍보 콘텐츠](/posts/홍보-콘텐츠/)
+- Knowledge: [숏폼 훅·홍보 콘텐츠](/posts/숏폼-훅-홍보-콘텐츠/)
+
+## Daily Reflection
+
+- '바이럴 숏폼 훅 라이브러리와 물리·스포츠 장면 기반 카운팅/결론형 홍보 콘텐츠 아이디어. 실패 결론과 배움, 왜 하는가를 함께 전달하는 형식.'은 오늘 어떻게 전진했는가? 다음 행동은 무엇인가? 신호: next action: 후보 장면별로 첫 2초 훅, 시청자 질문, 결론·실패·배움 문장을 설계한다., project: 홍보 콘텐츠, topic: 숏폼 훅·홍보 콘텐츠.
+- 오늘 승인된 기록은 프로젝트 '홍보 콘텐츠'에 대해 무엇을 드러냈는가? 특히 '바이럴 숏폼 훅 라이브러리와 물리·스포츠 장면 기반 카운팅/결론형 홍보 콘텐츠 아이디어. 실패 결론과 배움, 왜 하는가를 함께 전달하는 형식.'는 어떤 의미인가?
+- '바이럴 숏폼 훅 라이브러리와 물리·스포츠 장면 기반 카운팅/결론형 홍보 콘텐츠 아이디어. 실패 결론과 배움, 왜 하는가를 함께 전달하는 형식.' 이후 지식 주제 '숏폼 훅·홍보 콘텐츠'에서 명확히 하거나 연결하거나 업데이트할 것은 무엇인가?
+- 오늘 승인된 1개 항목을 보고, 미루거나 단순화하거나 위임할 것은 무엇인가?
+
+## Original
+
+홍보
+
+https://x.com/magicmike340/status/2124958032266191235
+
+https://viralhooks.org/#library
+https://transitionalhooks.com/social-media-video-hook-library/
+https://hookest.com/library
+
+[홍보 아이디어]
+후보1 펀치 / 2 redbull 묘기 / 권투 펀치할 각 횟수 / 유리병 유압 프레스 유리병 터졌을때 몇조각 나왔을까 / 축구 패스횟수
+
+
+결론내기., 실패 결론과 Lesson learned  take away, so what? 내가가 그리고 애 너가? 
+
+유저 한명 - 그동안의 결론과 왜 하는가들을 같이 ㄱㄱ
