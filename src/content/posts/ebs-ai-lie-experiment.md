@@ -189,3 +189,24 @@ https://hookest.com/library
 > “Lines of code are not an accomplishment — what matters is delivering value to the customer.”
 
 > “The only thing I know to do is return to the customer — who couldn’t care less how clever my scaffolding is.”
+
+---
+
+# 게임하면서 AI를 배우는 대학교 과제용 교육 프레임워크 구상
+
+- Source: discord
+- Captured: 2026-12-22T18:27:00+09:00
+- Type: project note
+- Destination: Projects
+- Next action: 게임형 AI 학습 프레임워크의 학습목표·게임루프·대학 과제 적용 구조 초안 작성
+- Project: [AI 게임 학습 프레임워크](/posts/ai-게임-학습-프레임워크/)
+
+## Daily Reflection
+
+- '게임하면서 AI를 배우는 대학교 과제용 교육 프레임워크 구상'은 오늘 어떻게 전진했는가? 다음 행동은 무엇인가? 신호: next action: 게임형 AI 학습 프레임워크의 학습목표·게임루프·대학 과제 적용 구조 초안 작성, project: AI 게임 학습 프레임워크.
+- 오늘 승인된 기록은 프로젝트 'AI 게임 학습 프레임워크'에 대해 무엇을 드러냈는가? 특히 '게임하면서 AI를 배우는 대학교 과제용 교육 프레임워크 구상'는 어떤 의미인가?
+- 오늘 승인된 1개 항목을 보고, 미루거나 단순화하거나 위임할 것은 무엇인가?
+
+## Original
+
+게임하면서 배우는. ai 배우는 컨셉으로. -> 대학교 과제로 만들게하기. framework
